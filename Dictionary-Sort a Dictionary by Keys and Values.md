@@ -1,4 +1,4 @@
-# ðŸ”¤ Dictionary-Python Program to Sort a Dictionary by Keys and Values
+#  Dictionary-Python Program to Sort a Dictionary by Keys and Values
 
 This Python program demonstrates how to sort a dictionary:
 - Alphabetically by keys
@@ -6,7 +6,7 @@ This Python program demonstrates how to sort a dictionary:
 
 ---
 
-## ðŸŽ¯ Aim
+##  Aim
 
 To write a Python program that sorts a dictionary's:
 - Keys in alphabetical order
@@ -14,7 +14,7 @@ To write a Python program that sorts a dictionary's:
 
 ---
 
-## ðŸ§  Algorithm
+## Algorithm
 
 1. **Start the program.**
 2. **Define** a dictionary with key-value pairs.
@@ -29,7 +29,7 @@ To write a Python program that sorts a dictionary's:
 
 ---
 
-## ðŸ§ªProgram
+## Program
 
 ```python
 dictionary = {'banana': 'yellow', 'apple': 'red', 'grape': 'purple', 'cherry': 'crimson'}
